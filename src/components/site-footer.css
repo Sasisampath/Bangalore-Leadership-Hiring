@@ -1,0 +1,15 @@
+.site-footer { background: var(--footer-bg); color: #fff; }
+.site-footer__inner { max-width: var(--max-content); margin-inline: auto; padding: 36px var(--page-padding) 0; }
+.site-footer__main { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 24px 48px; }
+.site-footer__logo { display: block; width: auto; height: 26px; }
+.site-footer__follow { margin: 16px 0 0; font-size: 15px; color: #fff; }
+.site-footer__social { display: flex; align-items: center; gap: 4px; margin: 6px 0 0 -11px; padding: 0; list-style: none; }
+.site-footer__social a { display: grid; place-items: center; width: 44px; height: 44px; transition: opacity .2s; }
+.site-footer__social a:hover { opacity: .7; }
+.site-footer__address { max-width: 280px; font-size: 14px; font-style: normal; line-height: 1.5; color: rgb(255 255 255 / .82); }
+.site-footer__bottom { margin-top: 24px; padding-block: 18px; border-top: 1px solid rgb(255 255 255 / .12); font-size: 14px; color: rgb(255 255 255 / .72); }
+.site-footer__bottom p { margin: 0; }
+/* Closing wordmark: dark letters with a faint outline; the Q keeps its brand colours. */
+.site-footer__wordmark-wrap { width: 80%; margin: clamp(32px, 6vw, 80px) auto 0; padding-bottom: 12px; }
+.site-footer__wordmark { display: block; width: 100%; height: auto; aspect-ratio: 382 / 63.5; overflow: visible; }
+.site-wordmark__letter { fill: color-mix(in srgb, var(--footer-bg) 93%, #fff); stroke: rgb(255 255 255 / .16); stroke-width: 1px; vector-effect: non-scaling-stroke; }

@@ -1,0 +1,16 @@
+/* Sticky navbar: logo · Jazz Updates · Join JazzClub. Mirrors the JazzHQ header (white, 1px border, dark button). */
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--border); }
+.site-header__inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 60px; max-width: var(--max-content); margin-inline: auto; padding-inline: var(--page-padding); }
+.site-header__brand { display: flex; flex-direction: column; justify-content: center; gap: 3px; min-width: 0; }
+.site-header__logo { display: block; width: auto; height: 20px; }
+.site-header__label { font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--violet-ink); line-height: 1; }
+.site-header__cta { display: inline-flex; align-items: center; justify-content: center; flex: none; min-height: 44px; padding: 10px 16px; border-radius: 10px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 500; white-space: nowrap; transition: opacity .2s; }
+.site-header__cta:hover { opacity: .88; }
+
+@media (min-width: 640px) {
+  .site-header__inner { height: 72px; }
+  .site-header__brand { flex-direction: row; align-items: center; gap: 16px; }
+  .site-header__logo { height: 26px; }
+  .site-header__label { font-size: 13px; letter-spacing: .02em; text-transform: none; font-weight: 600; color: var(--ink); padding-left: 16px; border-left: 1px solid var(--border); line-height: 24px; }
+  .site-header__cta { padding: 10px 20px; font-size: 15px; }
+}
